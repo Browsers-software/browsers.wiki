@@ -102,6 +102,7 @@ Examples:
 - `"github.com"` matches any scheme, exact domain `github.com`, any path, any query and any fragment. Same as `*://github.com/**`
 - `"https://github.com"` matches exact scheme `https`, exact domain `github.com` any path, any query and any fragment. Same as `https://github.com/**`
 - `"https://github.com/**/end"` matches exact scheme `https`, exact domain `github.com` and any path ending with `/end`, any query and any fragment. Same as `https://github.com/**/end`
+- `"https://github.com/"` matches exact scheme `https`, exact domain `github.com`, exact path `/`, any query and any fragment.
 - `"https://github.com/?#"` matches exact scheme `https`, exact domain `github.com`, exact path `/`, empty query ` ` and empty fragment ` `.
 
 You can't differentiate between exact url `https://github.com` without the trailing `/` and `https://github.com/` with the trailing `/`. But I also don't see a use-case for that.
