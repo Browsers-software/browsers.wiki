@@ -90,9 +90,9 @@ This is somewhat experimental and can contain bugs. Please report if you find an
 
 Matching:
 
-- `"something"` matches exact domain, with any scheme and path: `*://something/**`
-- `"https://something"` matches exact domain, with https scheme and any path: `https://something/**`
-- `"https://something/**/end"` matches exact domain, with https scheme and any path ending with /end: `https://something/**/end`
+- `"something"` matches exact domain, with any scheme and path. Same as `*://something/**`
+- `"https://something"` matches exact domain, with https scheme and any path. Same as `https://something/**`
+- `"https://something/**/end"` matches exact domain, with https scheme and any path ending with /end. Same as `https://something/**/end`
 
 Wildcards:
  - domain, path and query accepts `*` for single component and `**` for all components
