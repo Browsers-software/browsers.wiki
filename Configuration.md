@@ -90,11 +90,11 @@ URL patterns have home-made format (always a good idea right!), based vaguely on
 It is not thoroughly tested and can contain bugs. Please report if you find any.
 Also please report if it's not powerful enough and what would you want to do.
 
-Matching:
+Examples:
 
-- `"something"` matches exact domain, with any scheme and path. Same as `*://something/**`
-- `"https://something"` matches exact domain, with https scheme and any path. Same as `https://something/**`
-- `"https://something/**/end"` matches exact domain, with https scheme and any path ending with /end. Same as `https://something/**/end`
+- `"github.com"` matches any scheme, exact domain `github.com` and any path. Same as `*://github.com/**`
+- `"https://github.com"` matches scheme `https`, exact domain `github.com` and any path. Same as `https://github.com/**`
+- `"https://github.com/**/end"` matches `https` scheme exact domain `github.com` and any path ending with `/end`. Same as `https://github.com/**/end`
 
 URL contains of `scheme`://`domain`/`path`?`query`#`fragment`
 
