@@ -29,7 +29,7 @@ The path is usually:
 ## Configuration File Content
 
 The file looks something like this. Be aware that comments are not allowed in real file and are here only for explanation reasons.
-```
+```json
 {
   # Experimental, hide an whole app by profile. Can be useful if set of profiles in that browser changes often
   # and you want to always hide all of them.
@@ -82,4 +82,21 @@ Browser + browser profile combination is uniquely identified by `executable_path
 If the browser (or other application) does not support profiles, it's just `executable_path#`
 If the browser supports profiles and containers (only Firefox right now), it's `executable_path#profile_cli_arg_value#profile_cli_container_name`
 
+You can find Unique Profile ID from the cache file (`installed_browsers.json`) or in this same config file if you have changed order for the browser explicitly.
+
 #### URL Patterns
+
+This is somewhat experimental and can contain bugs. Please report if you find any.
+
+Matching:
+
+- `"something"` matches exact domain, with any scheme and path: `*://something/**`
+- `"https://something"` matches exact domain, with https scheme and any path: `https://something/**`
+- `"https://something/**/end"` matches exact domain, with https scheme and any path ending with /end: `https://something/**/end`
+
+Wildcards:
+ - domain, path and query accepts `*` for single component and `**` for all components
+   - domain components are `a.b.c`
+   - path components are `a/b/c`
+   - query components are `a&b&c`
+- scheme and fragment accept `*`
