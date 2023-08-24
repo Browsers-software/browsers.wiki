@@ -94,6 +94,8 @@ Matching:
 - `"https://something"` matches exact domain, with https scheme and any path. Same as `https://something/**`
 - `"https://something/**/end"` matches exact domain, with https scheme and any path ending with /end. Same as `https://something/**/end`
 
+URL contains of `scheme`://`domain`/`path`?`query`#`fragment`
+
 Wildcards:
  - domain, path and query accepts `*` for single component and `**` for all components
    - domain components are `a.b.c`
