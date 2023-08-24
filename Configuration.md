@@ -85,8 +85,10 @@ If the browser supports profiles and containers (only Firefox right now), it's `
 You can find Unique Profile ID from the cache file (`installed_browsers.json`) or in this same config file if you have changed order for the browser explicitly.
 
 #### URL Patterns
+URL patterns have home-made format (always a good idea right!), based vaguely on [globs](https://mywiki.wooledge.org/glob#Globs) and [Ant Patterns](https://ant.apache.org/manual/dirtasks.html#patterns)
 
-This is somewhat experimental and can contain bugs. Please report if you find any.
+It is not thoroughly tested and can contain bugs. Please report if you find any.
+Also please report if it's not powerful enough and what would you want to do.
 
 Matching:
 
