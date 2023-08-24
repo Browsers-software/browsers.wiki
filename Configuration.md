@@ -96,7 +96,7 @@ Examples:
 - `"https://github.com"` matches scheme `https`, exact domain `github.com` and any path. Same as `https://github.com/**`
 - `"https://github.com/**/end"` matches `https` scheme exact domain `github.com` and any path ending with `/end`. Same as `https://github.com/**/end`
 
-URL contains of `scheme`://`domain`/`path`?`query`#`fragment`
+URL contains of `scheme://domain/path?query#fragment` (no basic auth user:password or port support at this point)
 
 Wildcards:
  - domain, path and query accepts `*` for single component and `**` for all components
