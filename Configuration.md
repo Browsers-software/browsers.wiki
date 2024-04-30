@@ -29,17 +29,17 @@ The path is usually:
 ## Configuration File Content
 
 The file looks something like this. Be aware that comments are not allowed in real file and are here only for explanation reasons.
-```json
+```json5
 {
-  # Experimental, hide an whole app by profile. Can be useful if set of profiles in that browser changes often
-  # and you want to always hide all of them.
+  // Experimental, hide an whole app by profile. Can be useful if set of profiles in that browser changes often
+  // and you want to always hide all of them.
   "hidden_apps": [],
-  # Hide specific browser profile. Same as hiding via UI (either hiding a profile or all profiles of a browser)
+  // Hide specific browser profile. Same as hiding via UI (either hiding a profile or all profiles of a browser)
   "hidden_profiles": [
     "/Applications/Firefox Developer Edition.app/Contents/MacOS/firefox#default",
     "/Applications/Firefox.app/Contents/MacOS/firefox#default-beta-1"
   ],
-  # Explicit order of browser profiles. Same as ordering via UI
+  // Explicit order of browser profiles. Same as ordering via UI
   "profile_order": [
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome#Default",
     "/Applications/Firefox.app/Contents/MacOS/firefox#default#Personal",
@@ -50,27 +50,27 @@ The file looks something like this. Be aware that comments are not allowed in re
     "/Applications/Firefox.app/Contents/MacOS/firefox#default#Shopping",
     "/Applications/Firefox.app/Contents/MacOS/firefox#default#Work"
   ],
-  # Profile unique id. If this is not null, then all pages, except the ones covered by explicit rule,
-  # will be automatically opened by this browser (profile)
-  # Value is in format `executable_path#profile_cli_arg_value` or `executable_path#` if no profile support for the app
+  // Profile unique id. If this is not null, then all pages, except the ones covered by explicit rule,
+  // will be automatically opened by this browser (profile)
+  // Value is in format `executable_path#profile_cli_arg_value` or `executable_path#` if no profile support for the app
   "default_profile": null,
-  # List of automatic opening rules
+  // List of automatic opening rules
   "rules": [
     {
-      # Experimental (macOS only): open only when link was clicked in source_app. Works only in macOS. Format app bundle id
+      // Experimental (macOS only): open only when link was clicked in source_app. Works only in macOS. Format app bundle id
       "source_app": null,
-      # URL pattern when to use this rule (see below for URL pattern syntax)
+      // URL pattern when to use this rule (see below for URL pattern syntax)
       "url_pattern": "**/something",
-      # which profile to open in
-      # Value is in format `executable_path#profile_cli_arg_value` or `executable_path#` if no profile support for the app
+      // which profile to open in
+      // Value is in format `executable_path#profile_cli_arg_value` or `executable_path#` if no profile support for the app
       "profile": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome#Profile 3",
-      # whether to open the app in incognito mode if it supports it
+      // whether to open the app in incognito mode if it supports it
       "incognito": false
     }
   ],
-  # various UI settings (there are not many right now)
+  // various UI settings (there are not many right now)
   "ui": {
-    # whether to show the hotkeys (1-9) visually in UI. If disabled the hotkeys themselves will still work.
+    // whether to show the hotkeys (1-9) visually in UI. If disabled the hotkeys themselves will still work.
     "show_hotkeys": true
   }
 }
