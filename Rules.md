@@ -5,7 +5,7 @@ URL contains of `scheme://domain/path?query#fragment`. (No basic auth user:passw
 We match them with home-made pattern format (always a good idea, right!), based vaguely on [globs](https://mywiki.wooledge.org/glob#Globs) and [Ant Patterns](https://ant.apache.org/manual/dirtasks.html#patterns). It is not thoroughly tested and can contain bugs. Please report if you find any. Also please report if it's not powerful enough and what would you want to do.
 
 Pattern wildcards:
- - domain, path and query accepts `*` for single component and `**` for all components
+ - domain, path and query accepts `*` for single component (exactly one) and `**` for all (zero or more) components
    - domain components are `a.b.c`
    - path components are `a/b/c`
    - query components are `a&b&c`
