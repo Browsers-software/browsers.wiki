@@ -22,3 +22,8 @@ Examples:
 - `"https://github.com/?#"` matches exact scheme `https`, exact domain `github.com`, exact path `/`, empty query ` ` and empty fragment ` `.
 
 You can't differentiate between exact url `https://github.com` without the trailing `/` and `https://github.com/` with the trailing `/`. But I also don't see a use-case for that.
+
+More examples for domains:
+- `*.youtube.com` should match `<subdomain>.youtube.com`
+- `**.youtube.com` should match `youtube.com`, `<subdomain>.youtube.com` and `<subdomain>.<subdomain>.youtube.com` etc
+- `**.youtube.*` should match same as previous but with any top-level-domain
